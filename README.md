@@ -4,6 +4,19 @@
 
 A sleek, dark-themed PyQt6 desktop app that combines multiple media download tools under a single, customizable interface with animated dynamic backgrounds.
 
+## ⚠️ Disclaimer
+
+This software is provided strictly for **educational and personal use only**.
+
+The author does **not** endorse, encourage, or promote piracy, copyright infringement, or any illegal activity. This tool is designed as a technical demonstration of GUI development, web scraping, and API integration with Python and PyQt6.
+
+- **Users are solely responsible** for ensuring their use of this software complies with all applicable local, national, and international laws.
+- **Downloading copyrighted content** without the permission of the rights holder may be illegal in your jurisdiction.
+- The author **assumes no liability** for any misuse of this software or any damages arising from its use.
+- This software does **not** host, store, or distribute any copyrighted material.
+
+By using this software, you agree that you will only use it in compliance with all applicable laws and the terms of service of any third-party platforms.
+
 ## ✨ Features
 
 ### 🔍 RuTracker Search

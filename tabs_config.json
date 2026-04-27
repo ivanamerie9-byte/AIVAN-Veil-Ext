@@ -1,0 +1,62 @@
+{
+    "youtube": {
+        "title_text": "YouTube Converter",
+        "font_family": "Playfair Display",
+        "font_size": 26,
+        "tile_size": 22,
+        "texture_quality": 64,
+        "smooth_scaling": true,
+        "bg_mode": "gradient",
+        "bg_color": "#c3b986",
+        "grad_start": "#210e12",
+        "grad_end": "#5f2733",
+        "icon_file": "icon_lib/DC2.png",
+        "glow_color": "#5f2733",
+        "glow_opacity": 46
+    },
+    "pinterest": {
+        "title_text": "Pinterest Extactor",
+        "font_family": "Playfair Display",
+        "font_size": 26,
+        "tile_size": 22,
+        "texture_quality": 64,
+        "smooth_scaling": true,
+        "bg_mode": "gradient",
+        "bg_color": "#89825e",
+        "grad_start": "#1e1e1e",
+        "grad_end": "#89825e",
+        "icon_file": "DC.png",
+        "glow_color": "#c3b986",
+        "glow_opacity": 40
+    },
+    "tiktok": {
+        "title_text": "TikTok Downloader",
+        "font_family": "Playfair Display",
+        "font_size": 26,
+        "tile_size": 22,
+        "texture_quality": 64,
+        "smooth_scaling": true,
+        "bg_mode": "gradient",
+        "bg_color": "#8e877a",
+        "grad_start": "#1e1e1e",
+        "grad_end": "#8e877a",
+        "icon_file": "DC3.png",
+        "glow_color": "#8e877a",
+        "glow_opacity": 47
+    },
+    "instagram": {
+        "title_text": "Reels Saver",
+        "font_family": "Playfair Display",
+        "font_size": 26,
+        "tile_size": 22,
+        "texture_quality": 64,
+        "smooth_scaling": true,
+        "bg_mode": "gradient",
+        "bg_color": "#1e2a24",
+        "grad_start": "#1e2a24",
+        "grad_end": "#476355",
+        "icon_file": "icon_lib/DC7.png",
+        "glow_color": "#476355",
+        "glow_opacity": 44
+    }
+}

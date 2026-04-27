@@ -1,0 +1,10 @@
+PyQt6>=6.5
+beautifulsoup4>=4.12
+curl-cffi>=0.5
+requests>=2.31
+selenium>=4.15
+webdriver-manager>=4.0
+yt-dlp>=2024.1
+librosa>=0.10
+numpy>=1.24
+instaloader>=4.10

@@ -1,0 +1,6 @@
+{
+    "visual_tile_size": 22,
+    "texture_quality": 64,
+    "smooth_scaling": true,
+    "_comment": "visual_tile_size=Grid Density. texture_quality=Sharpness. Set smooth_scaling=true for smooth/soapy look."
+}
